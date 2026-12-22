@@ -2,6 +2,9 @@
   "name": "auto-service-pro",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+  "node": "22.x"
+},
   "description": "Multilingual premium automotive service center website template",
   "scripts": {
     "start": "node server/index.js",
